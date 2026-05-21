@@ -1,0 +1,328 @@
+[
+  {
+    "model": "proyectos.proyecto",
+    "pk": 1,
+    "fields": {
+      "nombre": "Edificio Central",
+      "descripcion": "Construcción de edificio administrativo.",
+      "fecha_inicio": "2026-01-15",
+      "fecha_fin": "2026-11-30",
+      "presupuesto": "850000000.00",
+      "avance": "88.50",
+      "estado": "activo",
+      "creado_en": "2026-05-21T10:00:00Z",
+      "actualizado_en": "2026-05-21T10:00:00Z"
+    }
+  },
+  {
+    "model": "proyectos.proyecto",
+    "pk": 2,
+    "fields": {
+      "nombre": "Parque Industrial Norte",
+      "descripcion": "",
+      "fecha_inicio": "2026-07-01",
+      "fecha_fin": null,
+      "presupuesto": "1200000000.00",
+      "avance": "0.00",
+      "estado": "planeado",
+      "creado_en": "2026-05-21T10:05:00Z",
+      "actualizado_en": "2026-05-21T10:05:00Z"
+    }
+  },
+  {
+    "model": "proyectos.proyecto",
+    "pk": 3,
+    "fields": {
+      "nombre": "Puente Vehicular Sur",
+      "descripcion": "Proyecto pausado por revisión presupuestal.",
+      "fecha_inicio": "2025-09-10",
+      "fecha_fin": "2026-09-10",
+      "presupuesto": "650000000.00",
+      "avance": "42.75",
+      "estado": "pausado",
+      "creado_en": "2026-05-21T10:10:00Z",
+      "actualizado_en": "2026-05-21T10:10:00Z"
+    }
+  },
+  {
+    "model": "proyectos.proyecto",
+    "pk": 4,
+    "fields": {
+      "nombre": "Urbanización Los Robles",
+      "descripcion": "Proyecto residencial finalizado.",
+      "fecha_inicio": "2025-02-01",
+      "fecha_fin": "2026-03-15",
+      "presupuesto": "980000000.00",
+      "avance": "100.00",
+      "estado": "finalizado",
+      "creado_en": "2026-05-21T10:15:00Z",
+      "actualizado_en": "2026-05-21T10:15:00Z"
+    }
+  },
+  {
+    "model": "proyectos.proyecto",
+    "pk": 5,
+    "fields": {
+      "nombre": "Centro Logístico Oriente",
+      "descripcion": "Cancelado por cambio de alcance.",
+      "fecha_inicio": "2025-05-20",
+      "fecha_fin": "2025-12-20",
+      "presupuesto": "430000000.00",
+      "avance": "18.00",
+      "estado": "cancelado",
+      "creado_en": "2026-05-21T10:20:00Z",
+      "actualizado_en": "2026-05-21T10:20:00Z"
+    }
+  },
+  {
+    "model": "proyectos.proyecto",
+    "pk": 6,
+    "fields": {
+      "nombre": "Torre Empresarial Beta",
+      "descripcion": "Construcción de torre de oficinas.",
+      "fecha_inicio": "2026-02-10",
+      "fecha_fin": "2027-01-10",
+      "presupuesto": "1500000000.00",
+      "avance": "57.30",
+      "estado": "activo",
+      "creado_en": "2026-05-21T10:25:00Z",
+      "actualizado_en": "2026-05-21T10:25:00Z"
+    }
+  },
+  {
+    "model": "proyectos.proyecto",
+    "pk": 7,
+    "fields": {
+      "nombre": "Colegio San Gabriel",
+      "descripcion": "Construcción de bloque académico.",
+      "fecha_inicio": "2026-04-05",
+      "fecha_fin": "2026-12-05",
+      "presupuesto": "720000000.00",
+      "avance": "25.00",
+      "estado": "activo",
+      "creado_en": "2026-05-21T10:30:00Z",
+      "actualizado_en": "2026-05-21T10:30:00Z"
+    }
+  },
+  {
+    "model": "proyectos.proyecto",
+    "pk": 8,
+    "fields": {
+      "nombre": "Hospital Local Fase 2",
+      "descripcion": "",
+      "fecha_inicio": "2026-08-01",
+      "fecha_fin": null,
+      "presupuesto": "2100000000.00",
+      "avance": "0.00",
+      "estado": "planeado",
+      "creado_en": "2026-05-21T10:35:00Z",
+      "actualizado_en": "2026-05-21T10:35:00Z"
+    }
+  },
+  {
+    "model": "proyectos.proyecto",
+    "pk": 9,
+    "fields": {
+      "nombre": "Vía Rural El Progreso",
+      "descripcion": "Mejoramiento de vía rural.",
+      "fecha_inicio": "2026-03-01",
+      "fecha_fin": "2026-10-01",
+      "presupuesto": "540000000.00",
+      "avance": "63.40",
+      "estado": "activo",
+      "creado_en": "2026-05-21T10:40:00Z",
+      "actualizado_en": "2026-05-21T10:40:00Z"
+    }
+  },
+  {
+    "model": "proyectos.proyecto",
+    "pk": 10,
+    "fields": {
+      "nombre": "Bodega Zona Franca",
+      "descripcion": "Proyecto próximo a cierre administrativo.",
+      "fecha_inicio": "2025-01-10",
+      "fecha_fin": "2026-01-30",
+      "presupuesto": "890000000.00",
+      "avance": "99.99",
+      "estado": "finalizado",
+      "creado_en": "2026-05-21T10:45:00Z",
+      "actualizado_en": "2026-05-21T10:45:00Z"
+    }
+  },
+
+  {
+    "model": "proyectos.actividad",
+    "pk": 1,
+    "fields": {
+      "proyecto": 1,
+      "nombre": "Cimentación",
+      "responsable": "Equipo de obra civil",
+      "fecha_inicio": "2026-01-20",
+      "fecha_fin": "2026-03-20",
+      "porcentaje_avance": "100.00",
+      "estado": "completada",
+      "creado_en": "2026-05-21T11:00:00Z"
+    }
+  },
+  {
+    "model": "proyectos.actividad",
+    "pk": 2,
+    "fields": {
+      "proyecto": 1,
+      "nombre": "Estructura principal",
+      "responsable": "Contratista estructural",
+      "fecha_inicio": "2026-03-25",
+      "fecha_fin": "2026-08-30",
+      "porcentaje_avance": "82.00",
+      "estado": "en_progreso",
+      "creado_en": "2026-05-21T11:05:00Z"
+    }
+  },
+  {
+    "model": "proyectos.actividad",
+    "pk": 3,
+    "fields": {
+      "proyecto": 3,
+      "nombre": "Revisión presupuestal",
+      "responsable": "Área financiera",
+      "fecha_inicio": "2026-02-01",
+      "fecha_fin": null,
+      "porcentaje_avance": "40.00",
+      "estado": "bloqueada",
+      "creado_en": "2026-05-21T11:10:00Z"
+    }
+  },
+  {
+    "model": "proyectos.actividad",
+    "pk": 4,
+    "fields": {
+      "proyecto": 7,
+      "nombre": "Levantamiento arquitectónico",
+      "responsable": "Diseño",
+      "fecha_inicio": "2026-04-05",
+      "fecha_fin": "2026-05-15",
+      "porcentaje_avance": "65.00",
+      "estado": "en_progreso",
+      "creado_en": "2026-05-21T11:15:00Z"
+    }
+  },
+
+  {
+    "model": "proyectos.indicador",
+    "pk": 1,
+    "fields": {
+      "proyecto": 1,
+      "nombre": "Avance físico",
+      "tipo": "avance",
+      "valor": "88.50",
+      "umbral": "75.00",
+      "unidad": "%",
+      "fecha_medicion": "2026-05-21",
+      "creado_en": "2026-05-21T12:00:00Z"
+    }
+  },
+  {
+    "model": "proyectos.indicador",
+    "pk": 2,
+    "fields": {
+      "proyecto": 3,
+      "nombre": "Control presupuestal",
+      "tipo": "costo",
+      "valor": "55.00",
+      "umbral": "80.00",
+      "unidad": "%",
+      "fecha_medicion": "2026-05-21",
+      "creado_en": "2026-05-21T12:05:00Z"
+    }
+  },
+  {
+    "model": "proyectos.indicador",
+    "pk": 3,
+    "fields": {
+      "proyecto": 7,
+      "nombre": "Cumplimiento de calidad",
+      "tipo": "calidad",
+      "valor": "68.00",
+      "umbral": "90.00",
+      "unidad": "%",
+      "fecha_medicion": "2026-05-21",
+      "creado_en": "2026-05-21T12:10:00Z"
+    }
+  },
+  {
+    "model": "proyectos.indicador",
+    "pk": 4,
+    "fields": {
+      "proyecto": 5,
+      "nombre": "Cumplimiento de cronograma",
+      "tipo": "tiempo",
+      "valor": "50.00",
+      "umbral": "80.00",
+      "unidad": "%",
+      "fecha_medicion": "2026-05-21",
+      "creado_en": "2026-05-21T12:15:00Z"
+    }
+  },
+  {
+    "model": "proyectos.indicador",
+    "pk": 5,
+    "fields": {
+      "proyecto": 6,
+      "nombre": "Plan de mitigación",
+      "tipo": "riesgo",
+      "valor": "88.00",
+      "umbral": "80.00",
+      "unidad": "%",
+      "fecha_medicion": "2026-05-21",
+      "creado_en": "2026-05-21T12:20:00Z"
+    }
+  },
+  {
+    "model": "proyectos.indicador",
+    "pk": 6,
+    "fields": {
+      "proyecto": 9,
+      "nombre": "Avance programado",
+      "tipo": "avance",
+      "valor": "63.40",
+      "umbral": "70.00",
+      "unidad": "%",
+      "fecha_medicion": "2026-05-21",
+      "creado_en": "2026-05-21T12:25:00Z"
+    }
+  },
+
+  {
+    "model": "proyectos.reporte",
+    "pk": 1,
+    "fields": {
+      "proyecto": 1,
+      "titulo": "Reporte ejecutivo Edificio Central",
+      "tipo": "ejecutivo",
+      "resumen": "El proyecto presenta buen avance general y mantiene indicadores saludables.",
+      "fecha_generacion": "2026-05-21T13:00:00Z"
+    }
+  },
+  {
+    "model": "proyectos.reporte",
+    "pk": 2,
+    "fields": {
+      "proyecto": 3,
+      "titulo": "Reporte financiero Puente Vehicular Sur",
+      "tipo": "financiero",
+      "resumen": "Se identifica desviación presupuestal que requiere revisión prioritaria.",
+      "fecha_generacion": "2026-05-21T13:05:00Z"
+    }
+  },
+  {
+    "model": "proyectos.reporte",
+    "pk": 3,
+    "fields": {
+      "proyecto": 7,
+      "titulo": "Reporte semanal Colegio San Gabriel",
+      "tipo": "semanal",
+      "resumen": "El proyecto avanza, pero presenta riesgos en calidad y cumplimiento.",
+      "fecha_generacion": "2026-05-21T13:10:00Z"
+    }
+  }
+]
