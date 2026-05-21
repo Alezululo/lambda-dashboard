@@ -1,7 +1,7 @@
 from django.db import models
 from django.db.models import Avg
 from rest_framework import viewsets
-from rest_framework.decorators import action
+from rest_framework.decorators import action, api_view
 from rest_framework.response import Response
 
 from .models import Proyecto, Actividad, Indicador, Reporte
@@ -64,3 +64,50 @@ class ReporteViewSet(viewsets.ModelViewSet):
     filterset_fields = ['tipo', 'proyecto']
     search_fields = ['titulo', 'resumen']
     ordering_fields = ['fecha_generacion', 'tipo']
+
+
+@api_view(['GET'])
+def dashboard_resumen(request):
+    total_proyectos_activos = Proyecto.objects.filter(
+        estado='activo'
+    ).count()
+
+    promedio_avance = Proyecto.objects.aggregate(
+        promedio=Avg('avance')
+    )['promedio'] or 0
+
+    top_proyectos = Proyecto.objects.order_by('-avance')[:5]
+
+    indicadores_criticos = Indicador.objects.select_related(
+        'proyecto'
+    ).filter(
+        valor__lt=models.F('umbral')
+    )
+
+    data = {
+        'total_proyectos_activos': total_proyectos_activos,
+        'promedio_avance': promedio_avance,
+        'top_proyectos': [
+            {
+                'id': proyecto.id,
+                'nombre': proyecto.nombre,
+                'avance': proyecto.avance,
+                'estado': proyecto.estado,
+            }
+            for proyecto in top_proyectos
+        ],
+        'indicadores_criticos': [
+            {
+                'id': indicador.id,
+                'nombre': indicador.nombre,
+                'tipo': indicador.tipo,
+                'valor': indicador.valor,
+                'umbral': indicador.umbral,
+                'unidad': indicador.unidad,
+                'proyecto': indicador.proyecto.nombre,
+            }
+            for indicador in indicadores_criticos
+        ],
+    }
+
+    return Response(data)
