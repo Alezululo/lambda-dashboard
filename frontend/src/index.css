@@ -131,6 +131,45 @@ th {
   margin-bottom: 8px;
 }
 
+.table-filters {
+  display: grid;
+  grid-template-columns: 1fr 180px 220px;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.table-filters input,
+.table-filters select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: white;
+}
+
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.pagination button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+@media (max-width: 700px) {
+  .table-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .pagination {
+    justify-content: center;
+  }
+}
+
 @media (max-width: 600px) {
   .dashboard {
     padding: 16px;
