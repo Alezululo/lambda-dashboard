@@ -1,0 +1,29 @@
+# Entornos y variables
+.env
+venv/
+backend/venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+
+# Django
+backend/staticfiles/
+backend/media/
+
+# Node / React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Docker
+*.log
